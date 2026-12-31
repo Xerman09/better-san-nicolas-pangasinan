@@ -43,7 +43,15 @@
       'leadership.kicker': '2025–2028 Term · COMELEC Verified',
       'leadership.title': 'Municipal Government Leadership',
       'hotlines.kicker': 'Who to Call',
-      'hotlines.title': 'San Nicolas Emergency & Utility Hotlines'
+      'hotlines.title': 'San Nicolas Emergency & Utility Hotlines',
+      'history.m1Title': 'Early Settlement & Founding',
+      'history.m1Body': 'Settlers led by Nicolas Patricio y Mejia and Isidra Sangalang arrived alongside Indigenous Igorot communities. The town was formally established in 1810, with Nicolas Patricio appointed Kapitan in 1818.',
+      'history.m2Title': 'Parish Separation from Tayug',
+      'history.m2Body': 'A Spanish Royal Decree by Governor Narciso Claveria granted spiritual separation from Tayug and established the Parish of San Nicolas de Tolentino, elevated to a vicariate in 1849.',
+      'history.m3Title': 'Battle of Villa Verde Trail',
+      'history.m3Body': 'The 32nd Infantry ("Red Arrow") Division fought alongside Filipino guerrillas and Igorot porters across Salacsac Pass and the Villa Verde Trail, liberating eastern Pangasinan during WWII.',
+      'history.m4Title': '1st Class Municipality & 40,144 Residents',
+      'history.m4Body': 'Classified as a 1st Municipal Income Class under RA 11964 / DOF DO 074-2024 (issued November 5, 2024; effective January 1, 2025), with 40,144 residents recorded in the PSA 2024 POPCEN.'
     },
     fil: {
       'nav.about': 'Tungkol',
@@ -82,7 +90,15 @@
       'leadership.kicker': 'Terminong 2025–2028 · COMELEC',
       'leadership.title': 'Mga Pinuno ng Pamahalaang Bayan',
       'hotlines.kicker': 'Sino ang Tatawagan',
-      'hotlines.title': 'Mga Emergency at Utility Hotline ng San Nicolas'
+      'hotlines.title': 'Mga Emergency at Utility Hotline ng San Nicolas',
+      'history.m1Title': 'Unang Paninirahan at Pagkatatag',
+      'history.m1Body': 'Dumating ang mga nanirahan sa pangunguna nina Nicolas Patricio y Mejia at Isidra Sangalang kasama ang mga katutubong Igorot. Itinatag ang bayan noong 1810 at naging Kapitan si Nicolas Patricio noong 1818.',
+      'history.m2Title': 'Paghiwalay ng Parokya mula sa Tayug',
+      'history.m2Body': 'Sa bisa ng Dekreto ng Hari ni Gob. Narciso Claveria noong Hunyo 18, 1846, itinatag ang Parokya ng San Nicolas de Tolentino at itinaas bilang bikaryato noong 1849.',
+      'history.m3Title': 'Labanan sa Villa Verde Trail (WWII)',
+      'history.m3Body': 'Lumaban ang 32nd Infantry ("Red Arrow") Division kasama ang mga gerilyang Pilipino at katutubong Igorot sa Salacsac Pass at Villa Verde Trail upang palayain ang silangang Pangasinan.',
+      'history.m4Title': '1st Class na Bayan at 40,144 na Residente',
+      'history.m4Body': 'Kinilalang 1st Municipal Income Class sa ilalim ng RA 11964 / DOF DO 074-2024 (inilabas Nobyembre 5, 2024; epektibo Enero 1, 2025), na may 40,144 residente sa PSA 2024 POPCEN.'
     },
     ilo: {
       'nav.about': 'Maipapan',
@@ -121,7 +137,15 @@
       'leadership.kicker': 'Termino 2025–2028 · COMELEC',
       'leadership.title': 'Dagiti Mangidaulo iti Gobierno ti Ili',
       'hotlines.kicker': 'Sino ti Awagan',
-      'hotlines.title': 'Emergency ken Utility Hotlines ti San Nicolas'
+      'hotlines.title': 'Emergency ken Utility Hotlines ti San Nicolas',
+      'history.m1Title': 'Immuna a Panagnaed ken Panakabangon',
+      'history.m1Body': 'Dimteng dagiti umili nga indauluan da Nicolas Patricio y Mejia ken Isidra Sangalang agraman dagiti katutubo nga Igorot. Nabangon ti ili idi 1810 ket nadutokan ni Nicolas Patricio kas Kapitan idi 1818.',
+      'history.m2Title': 'Panagsina ti Parokia manipud Tayug',
+      'history.m2Body': 'Babaen ti Royal Decree ni Gob. Narciso Claveria idi Hunio 18, 1846, naipasdek ti Parokia ni San Nicolas de Tolentino ket nagbalin a bikariato idi 1849.',
+      'history.m3Title': 'Gubat iti Villa Verde Trail (WWII)',
+      'history.m3Body': 'Nakilaban ti 32nd Infantry ("Red Arrow") Division agraman dagiti gerilia a Pilipino ken Igorot idiay Salacsac Pass ken Villa Verde Trail tapno malukatan ti daya a Pangasinan.',
+      'history.m4Title': '1st Class nga Ili ken 40,144 nga Umili',
+      'history.m4Body': 'Naideklara a 1st Municipal Income Class babaen ti RA 11964 / DOF DO 074-2024 (naipablaak Nobiembre 5, 2024; epektibo Enero 1, 2025), nga addaan 40,144 nga umili iti PSA 2024 POPCEN.'
     }
   };
 
