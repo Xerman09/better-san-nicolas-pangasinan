@@ -102,9 +102,58 @@
     </div>
   </div>
 
+  <!-- Site Header & Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="#main-content" aria-label="BetterSanNicolas Home">
+        <img src="assets/images/logo/bettersannicolas-logo.svg" alt="BetterSanNicolas — San Nicolas, Pangasinan" width="220" height="44" decoding="async" />
+      </a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <a href="#about-sannicolas" data-i18n="nav.about">About</a>
+        <a href="#municipal-services-gateway" data-i18n="nav.services">Services</a>
+        <a href="#transparency" data-i18n="nav.transparency">Transparency</a>
+        <a href="#explore-by-barangay" data-i18n="nav.barangays">33 Barangays</a>
+        <a href="#gis-directory" data-i18n="nav.gis">GIS Map</a>
+        <a href="#landmarks" data-i18n="nav.landmarks">Landmarks</a>
+        <a href="#sannicolas-news-section" data-i18n="nav.news">News</a>
+        <a href="#hotlines" data-i18n="nav.hotlines">Hotlines</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="global-search-trigger" class="search-trigger-btn" aria-label="Search San Nicolas portal">
+          <span>Search</span>
+          <kbd>Ctrl+K</kbd>
+        </button>
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="fil" aria-pressed="false">FIL</button>
+          <button type="button" class="lang-btn" data-lang="ilo" aria-pressed="false">ILO</button>
+        </div>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Global Search Modal (Ctrl+K) -->
+  <div id="global-search-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="global-search-title" hidden>
+    <div class="modal-dialog">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:0.85rem 1rem;border-bottom:1px solid #e2e8f0;">
+        <strong id="global-search-title">Search BetterSanNicolas (33 Barangays, Officials, Services, Hotlines)</strong>
+        <button type="button" id="global-search-close" class="btn btn-outline" style="padding:0.25rem 0.6rem;font-size:0.78rem;">Esc</button>
+      </div>
+      <div style="padding:0.75rem 1rem;border-bottom:1px solid #e2e8f0;">
+        <input id="global-search-input" type="search" class="hero-search-input" style="width:100%;border-color:#cbd5e1;" placeholder="Type a barangay (e.g. Malico, Poblacion East), official, or hotline..." autocomplete="off" />
+      </div>
+      <div id="global-search-results" class="search-results-list" aria-live="polite"></div>
+    </div>
+  </div>
+
   <main id="main-content">
     <!-- Homepage sections populated in Phases 1 through 4 -->
   </main>
   <script src="assets/js/advisory-banner.js" defer></script>
+  <script src="assets/js/global-search.js" defer></script>
+  <script src="assets/js/translations.js" defer></script>
 </body>
 </html>
