@@ -709,6 +709,40 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 4.2: Official LGU Facebook Feed -->
+    <section id="official-fb-feed" class="section home-fb-section" aria-labelledby="fb-heading">
+      <div class="container">
+        <div class="grid-2" style="align-items:center;">
+          <div>
+            <span class="section-kicker">Official Municipal Advisories</span>
+            <h2 id="fb-heading" class="section-title">LGU San Nicolas Official Facebook Feed</h2>
+            <p class="section-subtitle" style="margin-bottom:1.25rem;">
+              Follow verified announcements, weather suspensions, public health schedules, and civic updates directly from the Municipality of San Nicolas, Pangasinan ("My Home, My Pride").
+            </p>
+            <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+              <a href="https://www.facebook.com/snpmyhomemypride" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open Official Facebook Page →</a>
+              <a href="https://sannicolaspangasinan.gov.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Visit sannicolaspangasinan.gov.ph</a>
+            </div>
+          </div>
+
+          <div class="card" style="padding:0.75rem;display:flex;flex-direction:column;align-items:center;">
+            <iframe
+              id="lgu-fb-iframe"
+              title="Official Facebook Page Feed of Municipality of San Nicolas, Pangasinan"
+              style="width:100%;max-width:500px;height:520px;border:none;overflow:hidden;border-radius:8px;"
+              scrolling="no"
+              loading="lazy"
+              allow="encrypted-media"
+            ></iframe>
+            <p style="margin:0.6rem 0 0;font-size:0.8rem;color:#475569;text-align:center;">
+              Feed not loading in your browser?
+              <a href="https://www.facebook.com/snpmyhomemypride" target="_blank" rel="noopener noreferrer" style="font-weight:700;">View updates directly on Facebook →</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="assets/js/advisory-banner.js" defer></script>
@@ -722,5 +756,6 @@
   <script src="assets/js/weather-map.js" defer></script>
   <script src="assets/js/windy-radar.js" defer></script>
   <script src="assets/js/news-headlines.js" defer></script>
+  <script src="assets/js/fb-feed.js" defer></script>
 </body>
 </html>
