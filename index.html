@@ -929,6 +929,80 @@
       </div>
     </section>
   </main>
+
+  <!-- Phase 4.6: Site Footer -->
+  <footer class="site-footer" aria-label="BetterSanNicolas Footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/images/logo/bettersannicolas-logo-white.svg" alt="BetterSanNicolas" width="210" height="42" loading="lazy" decoding="async" style="margin-bottom:0.85rem;" />
+          <p style="margin:0;color:rgba(255,255,255,0.78);font-size:0.84rem;">
+            An independent, volunteer-built open civic portal for San Nicolanians (Municipality of San Nicolas, Pangasinan · PSGC 0105536000 · ZIP 2447). Not an official government website.
+          </p>
+        </div>
+        <div>
+          <h3 style="margin:0 0 0.65rem;font-size:0.9rem;color:#f2c91d;">Explore Portal</h3>
+          <ul style="list-style:none;margin:0;padding:0;display:grid;gap:0.35rem;">
+            <li><a href="#about-sannicolas">About San Nicolas</a></li>
+            <li><a href="#municipal-services-gateway">Citizen Services</a></li>
+            <li><a href="#transparency">Transparency Dashboard</a></li>
+            <li><a href="#explore-by-barangay">33 Barangays Map</a></li>
+            <li><a href="#gis-directory">GIS Directory</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin:0 0 0.65rem;font-size:0.9rem;color:#f2c91d;">Official Primary Sources</h3>
+          <ul style="list-style:none;margin:0;padding:0;display:grid;gap:0.35rem;">
+            <li><a href="https://sannicolaspangasinan.gov.ph/" target="_blank" rel="noopener noreferrer">LGU San Nicolas Website</a></li>
+            <li><a href="https://www.facebook.com/snpmyhomemypride" target="_blank" rel="noopener noreferrer">LGU Official Facebook</a></li>
+            <li><a href="https://www.pangasinan.gov.ph/" target="_blank" rel="noopener noreferrer">Province of Pangasinan</a></li>
+            <li><a href="https://saniwad.gov.ph/" target="_blank" rel="noopener noreferrer">SANIWAD Water District</a></li>
+            <li><a href="https://www.coa.gov.ph/" target="_blank" rel="noopener noreferrer">Commission on Audit (COA)</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="margin:0 0 0.65rem;font-size:0.9rem;color:#f2c91d;">Emergency &amp; Offline</h3>
+          <ul style="list-style:none;margin:0;padding:0;display:grid;gap:0.35rem;">
+            <li><a href="tel:911">National Emergency: 911</a></li>
+            <li><a href="tel:+639178130141">MDRRMO: 0917-813-0141</a></li>
+            <li><a href="tel:+639171874611">BFP Fire: 0917-187-4611</a></li>
+            <li><a href="tel:+639208410437">PNP Police: 0920-841-0437</a></li>
+            <li><a href="offline.html">Offline Hotlines Card</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>BetterSanNicolas · bettersannicolaspangasinan.org · Built for San Nicolanians at ₱0 taxpayer cost</span>
+        <span>MIT License · Open Civic Data (PSA, COMELEC, BLGF, DPWH, COA, OSM)</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Volunteer Information Modal -->
+  <div id="vol-popup-overlay" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="vol-popup-title" hidden>
+    <div class="modal-dialog" style="padding:1.5rem;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;">
+        <h3 id="vol-popup-title" style="margin:0;color:#0032a0;">Built by Volunteers for San Nicolanians</h3>
+        <button type="button" id="vol-popup-close" class="btn btn-outline" style="padding:0.25rem 0.65rem;font-size:0.8rem;">Close</button>
+      </div>
+      <p style="margin:0 0 0.85rem;color:#334155;font-size:0.92rem;">
+        BetterSanNicolas is an open-source civic directory created by volunteers so every San Nicolanian can easily find verified municipal services, 33-barangay demographics, DPWH contracts, and 24/7 emergency hotlines — at ₱0 cost to taxpayers.
+      </p>
+      <p style="margin:0;color:#475569;font-size:0.86rem;">
+        Have a verified update? Email <a href="mailto:volunteer@bettersannicolaspangasinan.org">volunteer@bettersannicolaspangasinan.org</a> or submit a pull request on GitHub.
+      </p>
+    </div>
+  </div>
+
+  <!-- Floating Accessibility Bar -->
+  <div class="a11y-bar" role="region" aria-label="Accessibility controls">
+    <span style="font-size:0.72rem;font-weight:700;padding:0 0.25rem;color:#f2c91d;">A11y</span>
+    <button type="button" id="a11y-contrast" class="a11y-btn" aria-pressed="false">Contrast</button>
+    <button type="button" id="a11y-text" class="a11y-btn" aria-pressed="false">A+</button>
+    <button type="button" id="a11y-motion" class="a11y-btn" aria-pressed="false">Motion</button>
+  </div>
+
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="assets/js/advisory-banner.js" defer></script>
   <script src="assets/js/global-search.js" defer></script>
@@ -942,5 +1016,7 @@
   <script src="assets/js/windy-radar.js" defer></script>
   <script src="assets/js/news-headlines.js" defer></script>
   <script src="assets/js/fb-feed.js" defer></script>
+  <script src="assets/js/human-check.js" defer></script>
+  <script src="assets/js/accessibility-bar.js" defer></script>
 </body>
 </html>
