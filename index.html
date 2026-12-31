@@ -337,7 +337,7 @@
           <article class="card">
             <h3 style="margin:0 0 0.4rem;color:#0032a0;font-size:1.08rem;">Emergency (MDRRMO) &amp; Tourism</h3>
             <p style="margin:0 0 0.85rem;color:#475569;font-size:0.9rem;">
-              24/7 disaster response (`0917-813-0141`), eco-tourism visitor registration for Agpay Falls, Malico, and Villa Verde Trail (`0954-974-5079`).
+              24/7 disaster response (0917-813-0141), eco-tourism visitor registration for Agpay Falls, Malico, and Villa Verde Trail (0954-974-5079).
             </p>
             <div style="display:flex;gap:0.75rem;flex-wrap:wrap;font-size:0.86rem;font-weight:700;">
               <a href="https://sannicolaspangasinan.gov.ph/citizens-charter-mdrrmo/" target="_blank" rel="noopener noreferrer">MDRRMO Charter →</a>
@@ -347,11 +347,100 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 2.5: Transparency Dashboard (Budget, Contracts, DPWH & COA) -->
+    <section id="transparency" class="section section-alt transparency-dashboard-section" aria-labelledby="transparency-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="transparency.kicker">Open Data &amp; Accountability</span>
+          <h2 id="transparency-heading" class="section-title" data-i18n="transparency.title">Municipal Transparency Dashboard</h2>
+          <p class="section-subtitle">
+            Verified BLGF CY 2024 financial statements, Sangguniang Panlalawigan–approved CY 2025 &amp; CY 2026 municipal budgets, DPWH Pangasinan 3rd DEO infrastructure contracts strictly within San Nicolas, and Commission on Audit (COA) reports.
+          </p>
+        </div>
+
+        <!-- KPI Summary Strip -->
+        <div class="grid-4" style="margin-bottom:1.5rem;">
+          <div class="card">
+            <div class="stat-value tabular-nums">₱296.36M</div>
+            <div class="stat-label">CY 2026 Annual Budget</div>
+            <div class="stat-source">₱296,356,801.00 · SP Res. No. 256-2025 (Feb. 16, 2026) + Supp. Budgets ₱13.00M &amp; ₱9.49M</div>
+          </div>
+          <div class="card">
+            <div class="stat-value tabular-nums">₱233.31M</div>
+            <div class="stat-label">BLGF CY 2024 Revenue</div>
+            <div class="stat-source">Exact: ₱233,313,882.51 · Expenditure: ₱209,358,486.48 (BLGF)</div>
+          </div>
+          <div class="card">
+            <div class="stat-value tabular-nums">₱395.29M</div>
+            <div class="stat-label">BLGF CY 2024 Assets</div>
+            <div class="stat-source">Exact: ₱395,293,947.79 · Liabilities: ₱107,383,445.28 (BLGF)</div>
+          </div>
+          <div class="card">
+            <div class="stat-value tabular-nums">35 Entities</div>
+            <div class="stat-label">Tracked Public Entities</div>
+            <div class="stat-source">LGU San Nicolas · SANIWAD Water District · 33 Component Barangays</div>
+          </div>
+        </div>
+
+        <div class="tab-bar" role="tablist" aria-label="Transparency categories">
+          <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-trans-tab="budget">Budgets &amp; Procurement</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="dpwh">DPWH 3rd DEO Map (6 Verified)</button>
+          <button type="button" class="tab-btn" role="tab" aria-selected="false" data-trans-tab="coa">COA Audit Reports</button>
+        </div>
+
+        <!-- Tab 1: Budgets & PhilGEPS -->
+        <div class="tab-panel card" data-trans-panel="budget" role="tabpanel">
+          <h3 style="margin:0 0 0.75rem;font-size:1.05rem;">Approved Municipal Budgets (Sangguniang Panlalawigan of Pangasinan)</h3>
+          <ul style="margin:0 0 1.1rem;padding-left:1.25rem;color:#334155;font-size:0.92rem;line-height:1.75;">
+            <li><strong>CY 2026 Annual Budget:</strong> ₱296,356,801.00 — Approved via SP Resolution No. 256-2025 (Feb. 16, 2026)</li>
+            <li><strong>CY 2026 Supplemental Budget No. 1:</strong> ₱13,000,000.00 — SP Resolution No. 949-2026 (Aug. 17, 2026)</li>
+            <li><strong>CY 2026 Supplemental Budget No. 2:</strong> ₱9,493,003.82 — SP Resolution No. 1137-2026 (Oct. 12, 2026)</li>
+            <li><strong>CY 2025 Annual Budget &amp; AIP:</strong> ₱263,562,510.00 — Appropriation Ord. No. 6, S-2024; SP Res. Nos. 331-2025 &amp; 332-2025 (Mar. 3, 2025; NTA ₱229.58M; 20% Dev. Fund ₱45.92M; 5% LDRRMF ₱13.42M)</li>
+            <li><strong>CY 2025 Supplemental Budget No. 1:</strong> ₱7,858,040.78 — SP Resolution No. 779-2025 (Sept. 15, 2025)</li>
+          </ul>
+          <div style="display:flex;gap:0.75rem;flex-wrap:wrap;">
+            <a href="https://notices.philgeps.gov.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">PhilGEPS Procurement Portal</a>
+            <a href="https://sannicolaspangasinan.gov.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LGU Transparency Page</a>
+            <a href="https://www.pangasinan.gov.ph/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Pangasinan SP Resolutions</a>
+          </div>
+        </div>
+
+        <!-- Tab 2: DPWH Pangasinan 3rd DEO 2-Pane Leaflet Explorer -->
+        <div class="tab-panel" data-trans-panel="dpwh" role="tabpanel" hidden>
+          <div class="grid-2">
+            <div id="dpwh-contracts-list" class="dpwh-list" aria-label="Verified DPWH contracts in San Nicolas"></div>
+            <div id="dpwh-leaflet-map" class="leaflet-box" aria-label="DPWH Pangasinan 3rd DEO contracts map for San Nicolas"></div>
+          </div>
+        </div>
+
+        <!-- Tab 3: COA Reports Accordion -->
+        <div class="tab-panel card" data-trans-panel="coa" role="tabpanel" hidden>
+          <h3 style="margin:0 0 0.75rem;font-size:1.05rem;">Commission on Audit (COA) Annual Audit Reports</h3>
+          <details open style="margin-bottom:0.75rem;border:1px solid #e2e8f0;border-radius:8px;padding:0.75rem 1rem;">
+            <summary style="font-weight:700;cursor:pointer;">Municipality of San Nicolas, Pangasinan (LGU Annual Audit Reports)</summary>
+            <p style="margin:0.5rem 0 0;font-size:0.9rem;color:#475569;">
+              Access official COA Annual Audit Reports under <strong>Region I → Pangasinan → Municipalities → San Nicolas</strong>.
+              <a href="https://www.coa.gov.ph/reports/annual-audit-reports/" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Open COA Annual Audit Reports Portal →</a>
+            </p>
+          </details>
+          <details style="border:1px solid #e2e8f0;border-radius:8px;padding:0.75rem 1rem;">
+            <summary style="font-weight:700;cursor:pointer;">San Nicolas Water District (SANIWAD) — Water District Audit Reports</summary>
+            <p style="margin:0.5rem 0 0;font-size:0.9rem;color:#475569;">
+              Access official COA Water District audit reports for SANIWAD (CCC No. 255) under <strong>Region I → Water Districts → San Nicolas Water District</strong>.
+              <a href="https://www.coa.gov.ph/reports/annual-audit-reports/" target="_blank" rel="noopener noreferrer" style="font-weight:700;">Open COA Water District Reports →</a>
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
   </main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="assets/js/advisory-banner.js" defer></script>
   <script src="assets/js/global-search.js" defer></script>
   <script src="assets/js/translations.js" defer></script>
   <script src="assets/js/info-bar.js" defer></script>
   <script src="assets/js/hero-search.js" defer></script>
+  <script src="assets/js/transparency-dashboard.js" defer></script>
 </body>
 </html>
