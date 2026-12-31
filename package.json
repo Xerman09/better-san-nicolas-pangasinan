@@ -1,0 +1,25 @@
+{
+  "name": "bettersannicolaspangasinan",
+  "version": "1.0.0",
+  "description": "Open civic portal for the Municipality of San Nicolas, Pangasinan — My Home, My Pride",
+  "homepage": "https://bettersannicolaspangasinan.org",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Xerman09/better-san-nicolas-pangasinan.git"
+  },
+  "scripts": {
+    "verify": "node scripts/verify-pr-gate.js",
+    "generate:logo": "node scripts/generate_sannicolas_pangasinan_logo.js",
+    "sync:news": "node scripts/sync-sannicolas-pangasinan-news.js",
+    "sync:seo": "node scripts/sync-seo-domain.js https://bettersannicolaspangasinan.org"
+  },
+  "keywords": [
+    "san-nicolas",
+    "pangasinan",
+    "bettergov",
+    "civic-portal",
+    "open-data",
+    "lgu"
+  ],
+  "license": "MIT"
+}
