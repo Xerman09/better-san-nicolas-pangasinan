@@ -160,11 +160,32 @@
   </div>
 
   <main id="main-content">
-    <!-- Homepage sections populated in Phases 1 through 4 -->
+    <!-- Municipal Hero Banner -->
+    <section class="home-hero-v2" aria-labelledby="hero-heading">
+      <div class="hero-landmark-bg" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-badge" data-i18n="hero.badge">My Home, My Pride · Easternmost Gateway of Pangasinan</div>
+        <h1 id="hero-heading" class="hero-title" data-i18n="hero.title">Welcome to San Nicolas, Pangasinan</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">
+          Your independent, volunteer-built open civic portal at the foot of the Caraballo Mountains and historic Villa Verde Trail — verified public services, 33-barangay data, transparency records, and 24/7 emergency hotlines.
+        </p>
+
+        <form id="hero-search-form" class="hero-search-form" role="search" aria-label="Quick search services and barangays">
+          <input id="hero-search-input" type="search" class="hero-search-input" placeholder="Search 33 barangays, services, officials, or hotlines..." aria-label="Search San Nicolas portal" />
+          <button type="submit" class="btn btn-accent">Search</button>
+        </form>
+
+        <div class="hero-ctas">
+          <a href="#municipal-services-gateway" class="btn btn-accent" data-i18n="hero.ctaServices">Explore Citizen Services</a>
+          <a href="#explore-by-barangay" class="btn btn-outline" data-i18n="hero.ctaBarangays">Explore 33 Barangays</a>
+        </div>
+      </div>
+    </section>
   </main>
   <script src="assets/js/advisory-banner.js" defer></script>
   <script src="assets/js/global-search.js" defer></script>
   <script src="assets/js/translations.js" defer></script>
   <script src="assets/js/info-bar.js" defer></script>
+  <script src="assets/js/hero-search.js" defer></script>
 </body>
 </html>
