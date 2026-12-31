@@ -434,6 +434,52 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 3.1: Explore by Barangay (33-Barangay Voronoi SVG Explorer) -->
+    <section id="explore-by-barangay" class="section" aria-labelledby="barangays-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="barangays.kicker">Interactive 33-Barangay Map</span>
+          <h2 id="barangays-heading" class="section-title" data-i18n="barangays.title">Explore San Nicolas by Barangay</h2>
+          <p class="section-subtitle">
+            Click any of the 33 official barangays clipped to San Nicolas's OpenStreetMap boundary (OSM Relation 17631782), extending northeast to upland Brgy. Malico. Totals verified to 0 discrepancy: PSA 2024 Pop. 40,144 · PSA 2020 Pop. 39,778 · COMELEC 2025 Voters 27,371.
+          </p>
+        </div>
+
+        <div class="barangay-explorer-grid">
+          <div class="barangay-svg-wrap">
+            <div id="barangay-svg-container">Loading 33-barangay interactive map…</div>
+            <div id="barangay-pills-container" class="brgy-pill-list" aria-label="Quick select barangay"></div>
+          </div>
+
+          <aside class="card" aria-live="polite">
+            <span class="section-kicker">Selected Barangay</span>
+            <h3 id="brgy-detail-name" style="margin:0 0 0.25rem;font-size:1.4rem;color:#0032a0;">Brgy. Poblacion East</h3>
+            <p id="brgy-detail-meta" style="margin:0 0 1rem;font-size:0.84rem;color:#475569;">PSGC 0105536020 · Urban Barangay · San Nicolas, Pangasinan 2447</p>
+
+            <div class="grid-3" style="gap:0.65rem;margin-bottom:1rem;">
+              <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:0.65rem;">
+                <div style="font-size:0.72rem;color:#475569;font-weight:700;">PSA 2024 Pop.</div>
+                <div id="brgy-detail-pop2024" class="tabular-nums" style="font-size:1.15rem;font-weight:800;color:#0032a0;">2,551</div>
+              </div>
+              <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:0.65rem;">
+                <div style="font-size:0.72rem;color:#475569;font-weight:700;">PSA 2020 Pop.</div>
+                <div id="brgy-detail-pop2020" class="tabular-nums" style="font-size:1.15rem;font-weight:800;color:#0f172a;">2,567</div>
+              </div>
+              <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:8px;padding:0.65rem;">
+                <div style="font-size:0.72rem;color:#475569;font-weight:700;">2025 Voters</div>
+                <div id="brgy-detail-voters" class="tabular-nums" style="font-size:1.15rem;font-weight:800;color:#047857;">1,815</div>
+              </div>
+            </div>
+
+            <p id="brgy-detail-notes" style="margin:0 0 1rem;font-size:0.9rem;color:#334155;">
+              Urban civic center: Municipal Hall, Rizal St., PNP, St. Nicholas Parish, San Nicolas NHS.
+            </p>
+            <a id="brgy-detail-directions" href="https://www.google.com/maps/search/?api=1&query=16.07245,120.76412" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Open in Google Maps →</a>
+          </aside>
+        </div>
+      </div>
+    </section>
   </main>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="assets/js/advisory-banner.js" defer></script>
@@ -442,5 +488,6 @@
   <script src="assets/js/info-bar.js" defer></script>
   <script src="assets/js/hero-search.js" defer></script>
   <script src="assets/js/transparency-dashboard.js" defer></script>
+  <script src="assets/js/barangay-explorer.js" defer></script>
 </body>
 </html>
