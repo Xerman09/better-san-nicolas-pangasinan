@@ -480,6 +480,26 @@
         </div>
       </div>
     </section>
+
+    <!-- Phase 3.2: Municipal Geospatial Directory (GIS Explorer) -->
+    <section id="gis-directory" class="section section-alt" aria-labelledby="gis-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="gis.kicker">Geospatial Directory</span>
+          <h2 id="gis-heading" class="section-title" data-i18n="gis.title">Municipal GIS &amp; Points of Interest</h2>
+          <p class="section-subtitle">
+            Verified OpenStreetMap municipal boundary (OSM Relation 17631782) with 50 bounding-box-checked POIs across Municipal Government, all 33 Barangays, Health, DepEd Schools, and Verified Landmarks.
+          </p>
+        </div>
+
+        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.75rem;margin-bottom:1rem;">
+          <div id="gis-filter-bar" class="tab-bar" style="margin-bottom:0;" role="group" aria-label="Filter GIS categories"></div>
+          <span id="gis-poi-count" class="tabular-nums" style="font-size:0.84rem;font-weight:700;color:#475569;">50 verified POIs displayed</span>
+        </div>
+
+        <div id="gis-leaflet-map" class="leaflet-box" aria-label="San Nicolas Municipal Geospatial Directory Map"></div>
+      </div>
+    </section>
   </main>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
   <script src="assets/js/advisory-banner.js" defer></script>
@@ -489,5 +509,6 @@
   <script src="assets/js/hero-search.js" defer></script>
   <script src="assets/js/transparency-dashboard.js" defer></script>
   <script src="assets/js/barangay-explorer.js" defer></script>
+  <script src="assets/js/gis-explorer.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,772 @@
+{
+  "municipality": "San Nicolas, Pangasinan",
+  "psgc": "0105536000",
+  "osmRelationId": 17631782,
+  "bbox": [
+    16.0424402,
+    16.2016897,
+    120.6768215,
+    120.880166
+  ],
+  "categories": [
+    "Municipal Gov",
+    "Barangay",
+    "Health / Clinic",
+    "Schools",
+    "Landmarks"
+  ],
+  "boundary": [
+    [
+      16.137394,
+      120.676822
+    ],
+    [
+      16.133591,
+      120.68291
+    ],
+    [
+      16.11409,
+      120.697289
+    ],
+    [
+      16.108138,
+      120.698633
+    ],
+    [
+      16.101629,
+      120.707838
+    ],
+    [
+      16.095366,
+      120.706787
+    ],
+    [
+      16.086254,
+      120.709188
+    ],
+    [
+      16.082447,
+      120.713723
+    ],
+    [
+      16.072321,
+      120.71574
+    ],
+    [
+      16.068396,
+      120.721274
+    ],
+    [
+      16.056041,
+      120.721125
+    ],
+    [
+      16.042643,
+      120.752326
+    ],
+    [
+      16.0425,
+      120.76214
+    ],
+    [
+      16.047199,
+      120.768916
+    ],
+    [
+      16.052532,
+      120.78484
+    ],
+    [
+      16.056156,
+      120.788963
+    ],
+    [
+      16.055324,
+      120.794018
+    ],
+    [
+      16.05856,
+      120.798594
+    ],
+    [
+      16.058238,
+      120.804418
+    ],
+    [
+      16.063238,
+      120.815848
+    ],
+    [
+      16.08321,
+      120.878534
+    ],
+    [
+      16.108399,
+      120.877765
+    ],
+    [
+      16.122582,
+      120.880166
+    ],
+    [
+      16.131686,
+      120.876182
+    ],
+    [
+      16.137761,
+      120.876647
+    ],
+    [
+      16.138666,
+      120.875415
+    ],
+    [
+      16.139055,
+      120.876797
+    ],
+    [
+      16.140748,
+      120.873681
+    ],
+    [
+      16.146828,
+      120.877015
+    ],
+    [
+      16.150698,
+      120.877268
+    ],
+    [
+      16.153337,
+      120.875498
+    ],
+    [
+      16.156421,
+      120.878133
+    ],
+    [
+      16.160125,
+      120.873007
+    ],
+    [
+      16.162657,
+      120.87284
+    ],
+    [
+      16.164706,
+      120.875988
+    ],
+    [
+      16.168744,
+      120.874094
+    ],
+    [
+      16.177653,
+      120.873869
+    ],
+    [
+      16.181477,
+      120.867252
+    ],
+    [
+      16.185575,
+      120.864621
+    ],
+    [
+      16.187617,
+      120.857306
+    ],
+    [
+      16.186602,
+      120.853283
+    ],
+    [
+      16.18811,
+      120.850143
+    ],
+    [
+      16.185272,
+      120.832974
+    ],
+    [
+      16.19041,
+      120.829562
+    ],
+    [
+      16.190573,
+      120.825855
+    ],
+    [
+      16.192562,
+      120.824901
+    ],
+    [
+      16.195958,
+      120.796531
+    ],
+    [
+      16.198618,
+      120.789099
+    ],
+    [
+      16.198271,
+      120.782765
+    ],
+    [
+      16.201099,
+      120.78116
+    ],
+    [
+      16.199842,
+      120.778618
+    ],
+    [
+      16.20169,
+      120.76399
+    ],
+    [
+      16.198392,
+      120.749157
+    ],
+    [
+      16.196617,
+      120.749462
+    ],
+    [
+      16.194471,
+      120.746159
+    ],
+    [
+      16.195324,
+      120.741162
+    ],
+    [
+      16.193766,
+      120.737914
+    ],
+    [
+      16.195276,
+      120.736172
+    ],
+    [
+      16.193987,
+      120.736395
+    ],
+    [
+      16.194616,
+      120.730485
+    ],
+    [
+      16.191112,
+      120.720806
+    ],
+    [
+      16.192427,
+      120.712506
+    ],
+    [
+      16.190835,
+      120.705126
+    ],
+    [
+      16.189163,
+      120.70191
+    ],
+    [
+      16.184227,
+      120.698392
+    ],
+    [
+      16.182536,
+      120.69139
+    ],
+    [
+      16.176893,
+      120.68925
+    ],
+    [
+      16.174057,
+      120.682493
+    ],
+    [
+      16.168887,
+      120.688376
+    ],
+    [
+      16.159613,
+      120.684171
+    ],
+    [
+      16.15817,
+      120.693183
+    ],
+    [
+      16.152502,
+      120.695071
+    ],
+    [
+      16.142534,
+      120.683423
+    ],
+    [
+      16.142073,
+      120.679445
+    ],
+    [
+      16.137394,
+      120.676822
+    ]
+  ],
+  "pois": [
+    {
+      "name": "San Nicolas Municipal Hall",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Rizal St., Brgy. Poblacion East, San Nicolas, Pangasinan 2447",
+      "lat": 16.0678,
+      "lon": 120.76081,
+      "note": "Seat of Municipal Government · 0917-813-9705"
+    },
+    {
+      "name": "PNP San Nicolas Police Station",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, San Nicolas, Pangasinan",
+      "lat": 16.0695,
+      "lon": 120.7621,
+      "note": "24/7 Police Assistance · 0920-841-0437 / 0998-598-5142"
+    },
+    {
+      "name": "San Nicolas Water District (SANIWAD)",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Zamora St., in front of Public Market, Brgy. Poblacion East",
+      "lat": 16.0708,
+      "lon": 120.7629,
+      "note": "CCC No. 255 · 0999-889-8987 / (075) 632-2510"
+    },
+    {
+      "name": "BFP San Nicolas Fire Station",
+      "category": "Municipal Gov",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, San Nicolas, Pangasinan",
+      "lat": 16.0686,
+      "lon": 120.7615,
+      "note": "24/7 Fire & Rescue · 0917-187-4611"
+    },
+    {
+      "name": "San Nicolas Rural Health Unit (RHU)",
+      "category": "Health / Clinic",
+      "barangay": "Brgy. Poblacion West",
+      "address": "Brgy. Poblacion West, San Nicolas, Pangasinan",
+      "lat": 16.0725,
+      "lon": 120.7582,
+      "note": "Primary Healthcare & Emergency Triage · 0950-514-6686 / 0999-855-8739"
+    },
+    {
+      "name": "San Nicolas National High School (ID 300354)",
+      "category": "Schools",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, San Nicolas, Pangasinan",
+      "lat": 16.0729,
+      "lon": 120.7646,
+      "note": "Public JHS/SHS · 1,071 learners (SY 2024–25)"
+    },
+    {
+      "name": "East Central School",
+      "category": "Schools",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, San Nicolas, Pangasinan",
+      "lat": 16.0722,
+      "lon": 120.7636,
+      "note": "Public Elementary School & COMELEC Voting Center"
+    },
+    {
+      "name": "Red Arrow High School (ID 400234)",
+      "category": "Schools",
+      "barangay": "Brgy. Poblacion West",
+      "address": "Brgy. Poblacion West, San Nicolas, Pangasinan",
+      "lat": 16.0731,
+      "lon": 120.7579,
+      "note": "Private JHS/SHS · 536 learners (SY 2024–25)"
+    },
+    {
+      "name": "Children's Learning Center (ID 400232)",
+      "category": "Schools",
+      "barangay": "Brgy. Poblacion West",
+      "address": "Brgy. Poblacion West, San Nicolas, Pangasinan",
+      "lat": 16.0728,
+      "lon": 120.7586,
+      "note": "Private School · Brgy. Poblacion West"
+    },
+    {
+      "name": "Dalumpinas Elementary School",
+      "category": "Schools",
+      "barangay": "Brgy. Dalumpinas",
+      "address": "Brgy. Dalumpinas, San Nicolas, Pangasinan",
+      "lat": 16.10368,
+      "lon": 120.76323,
+      "note": "Public Elementary School · Brgy. Dalumpinas"
+    },
+    {
+      "name": "St. Nicholas of Tolentino Parish Church",
+      "category": "Landmarks",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, San Nicolas, Pangasinan",
+      "lat": 16.0739,
+      "lon": 120.7622,
+      "note": "Diocese of Urdaneta · Parish established June 18, 1846"
+    },
+    {
+      "name": "San Nicolas Old Municipal Hall & Town Plaza",
+      "category": "Landmarks",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Rizal St., Brgy. Poblacion East, San Nicolas, Pangasinan",
+      "lat": 16.0681,
+      "lon": 120.7611,
+      "note": "Historic civic square & Town Plaza"
+    },
+    {
+      "name": "Red Arrow Monument",
+      "category": "Landmarks",
+      "barangay": "Brgy. Santa Maria East",
+      "address": "Brgy. Santa Maria East, San Nicolas, Pangasinan",
+      "lat": 16.09583,
+      "lon": 120.79138,
+      "note": "32nd Infantry Division WWII Liberation Memorial at Villa Verde Trail foot"
+    },
+    {
+      "name": "Villa Verde Trail & Malico WWII Memorials",
+      "category": "Landmarks",
+      "barangay": "Brgy. Malico",
+      "address": "Brgy. Malico, San Nicolas, Pangasinan",
+      "lat": 16.15808,
+      "lon": 120.82501,
+      "note": "Salacsac Pass WWII Heritage Zone & Caraballo highland gateway"
+    },
+    {
+      "name": "Agpay Eco Park & Agpay Falls",
+      "category": "Landmarks",
+      "barangay": "Brgy. San Felipe East",
+      "address": "Brgy. San Felipe East, San Nicolas, Pangasinan",
+      "lat": 16.15961,
+      "lon": 120.72794,
+      "note": "Forester Jose \"Pepe\" A. Cabanayan, Sr. Forest Nursery & Nature Park"
+    },
+    {
+      "name": "Lipit Falls & Cabalisian River",
+      "category": "Landmarks",
+      "barangay": "Brgy. Santa Maria East",
+      "address": "Brgy. Santa Maria East, San Nicolas, Pangasinan",
+      "lat": 16.1012,
+      "lon": 120.7985,
+      "note": "LGU-verified mountain eco-tourism waterfall & river corridor"
+    },
+    {
+      "name": "Pinsal Falls 1, 2 & 3",
+      "category": "Landmarks",
+      "barangay": "Brgy. Cacabugaoan",
+      "address": "Sitio Nagsimbaoaan, Brgy. Cacabugaoan, San Nicolas, Pangasinan",
+      "lat": 16.1138,
+      "lon": 120.84652,
+      "note": "Multi-tiered waterfall cascade in Sitio Nagsimbaoaan"
+    },
+    {
+      "name": "Brgy. Bensican Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Bensican",
+      "address": "Brgy. Bensican, San Nicolas, Pangasinan 2447",
+      "lat": 16.10801,
+      "lon": 120.74576,
+      "note": "PSGC 0105536001 · PSA 2024 Pop: 724 · 2025 Voters: 568"
+    },
+    {
+      "name": "Brgy. Cabitnongan Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Cabitnongan",
+      "address": "Brgy. Cabitnongan, San Nicolas, Pangasinan 2447",
+      "lat": 16.07907,
+      "lon": 120.76892,
+      "note": "PSGC 0105536002 · PSA 2024 Pop: 1,419 · 2025 Voters: 958"
+    },
+    {
+      "name": "Brgy. Caboloan Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Caboloan",
+      "address": "Brgy. Caboloan, San Nicolas, Pangasinan 2447",
+      "lat": 16.0744,
+      "lon": 120.72806,
+      "note": "PSGC 0105536003 · PSA 2024 Pop: 916 · 2025 Voters: 656"
+    },
+    {
+      "name": "Brgy. Cacabugaoan Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Cacabugaoan",
+      "address": "Brgy. Cacabugaoan, San Nicolas, Pangasinan 2447",
+      "lat": 16.1138,
+      "lon": 120.84652,
+      "note": "PSGC 0105536005 · PSA 2024 Pop: 1,369 · 2025 Voters: 955"
+    },
+    {
+      "name": "Brgy. Calanutian Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Calanutian",
+      "address": "Brgy. Calanutian, San Nicolas, Pangasinan 2447",
+      "lat": 16.09857,
+      "lon": 120.72909,
+      "note": "PSGC 0105536006 · PSA 2024 Pop: 598 · 2025 Voters: 396"
+    },
+    {
+      "name": "Brgy. Calaocan Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Calaocan",
+      "address": "Brgy. Calaocan, San Nicolas, Pangasinan 2447",
+      "lat": 16.08015,
+      "lon": 120.77779,
+      "note": "PSGC 0105536007 · PSA 2024 Pop: 1,228 · 2025 Voters: 892"
+    },
+    {
+      "name": "Brgy. Camanggaan Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Camanggaan",
+      "address": "Brgy. Camanggaan, San Nicolas, Pangasinan 2447",
+      "lat": 16.08103,
+      "lon": 120.74122,
+      "note": "PSGC 0105536008 · PSA 2024 Pop: 727 · 2025 Voters: 460"
+    },
+    {
+      "name": "Brgy. Camindoroan Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Camindoroan",
+      "address": "Brgy. Camindoroan, San Nicolas, Pangasinan 2447",
+      "lat": 16.08804,
+      "lon": 120.71872,
+      "note": "PSGC 0105536009 · PSA 2024 Pop: 600 · 2025 Voters: 436"
+    },
+    {
+      "name": "Brgy. Casaratan Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Casaratan",
+      "address": "Brgy. Casaratan, San Nicolas, Pangasinan 2447",
+      "lat": 16.063,
+      "lon": 120.7544,
+      "note": "PSGC 0105536010 · PSA 2024 Pop: 1,277 · 2025 Voters: 903"
+    },
+    {
+      "name": "Brgy. Dalumpinas Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Dalumpinas",
+      "address": "Brgy. Dalumpinas, San Nicolas, Pangasinan 2447",
+      "lat": 16.10368,
+      "lon": 120.76323,
+      "note": "PSGC 0105536011 · PSA 2024 Pop: 1,637 · 2025 Voters: 1,076"
+    },
+    {
+      "name": "Brgy. Fianza Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Fianza",
+      "address": "Brgy. Fianza, San Nicolas, Pangasinan 2447",
+      "lat": 16.14245,
+      "lon": 120.78042,
+      "note": "PSGC 0105536013 · PSA 2024 Pop: 987 · 2025 Voters: 610"
+    },
+    {
+      "name": "Brgy. Lungao Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Lungao",
+      "address": "Brgy. Lungao, San Nicolas, Pangasinan 2447",
+      "lat": 16.08584,
+      "lon": 120.75511,
+      "note": "PSGC 0105536015 · PSA 2024 Pop: 751 · 2025 Voters: 488"
+    },
+    {
+      "name": "Brgy. Malico Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Malico",
+      "address": "Brgy. Malico, San Nicolas, Pangasinan 2447",
+      "lat": 16.15808,
+      "lon": 120.82501,
+      "note": "PSGC 0105536016 · PSA 2024 Pop: 381 · 2025 Voters: 307"
+    },
+    {
+      "name": "Brgy. Malilion Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Malilion",
+      "address": "Brgy. Malilion, San Nicolas, Pangasinan 2447",
+      "lat": 16.09375,
+      "lon": 120.73855,
+      "note": "PSGC 0105536017 · PSA 2024 Pop: 1,288 · 2025 Voters: 888"
+    },
+    {
+      "name": "Brgy. Nagkaysa Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Nagkaysa",
+      "address": "Brgy. Nagkaysa, San Nicolas, Pangasinan 2447",
+      "lat": 16.06609,
+      "lon": 120.76142,
+      "note": "PSGC 0105536018 · PSA 2024 Pop: 997 · 2025 Voters: 740"
+    },
+    {
+      "name": "Brgy. Nining Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Nining",
+      "address": "Brgy. Nining, San Nicolas, Pangasinan 2447",
+      "lat": 16.05733,
+      "lon": 120.78276,
+      "note": "PSGC 0105536019 · PSA 2024 Pop: 534 · 2025 Voters: 382"
+    },
+    {
+      "name": "Brgy. Poblacion East Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Poblacion East",
+      "address": "Brgy. Poblacion East, San Nicolas, Pangasinan 2447",
+      "lat": 16.07245,
+      "lon": 120.76412,
+      "note": "PSGC 0105536020 · PSA 2024 Pop: 2,551 · 2025 Voters: 1,815"
+    },
+    {
+      "name": "Brgy. Poblacion West Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Poblacion West",
+      "address": "Brgy. Poblacion West, San Nicolas, Pangasinan 2447",
+      "lat": 16.07321,
+      "lon": 120.75775,
+      "note": "PSGC 0105536021 · PSA 2024 Pop: 592 · 2025 Voters: 504"
+    },
+    {
+      "name": "Brgy. Salingcob Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Salingcob",
+      "address": "Brgy. Salingcob, San Nicolas, Pangasinan 2447",
+      "lat": 16.09049,
+      "lon": 120.77299,
+      "note": "PSGC 0105536022 · PSA 2024 Pop: 980 · 2025 Voters: 675"
+    },
+    {
+      "name": "Brgy. Salpad Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Salpad",
+      "address": "Brgy. Salpad, San Nicolas, Pangasinan 2447",
+      "lat": 16.12426,
+      "lon": 120.73661,
+      "note": "PSGC 0105536023 · PSA 2024 Pop: 651 · 2025 Voters: 443"
+    },
+    {
+      "name": "Brgy. San Felipe East Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Felipe East",
+      "address": "Brgy. San Felipe East, San Nicolas, Pangasinan 2447",
+      "lat": 16.15961,
+      "lon": 120.72794,
+      "note": "PSGC 0105536024 · PSA 2024 Pop: 3,508 · 2025 Voters: 2,196"
+    },
+    {
+      "name": "Brgy. San Felipe West Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Felipe West",
+      "address": "Brgy. San Felipe West, San Nicolas, Pangasinan 2447",
+      "lat": 16.09965,
+      "lon": 120.71178,
+      "note": "PSGC 0105536025 · PSA 2024 Pop: 1,231 · 2025 Voters: 901"
+    },
+    {
+      "name": "Brgy. San Isidro Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Isidro",
+      "address": "Brgy. San Isidro, San Nicolas, Pangasinan 2447",
+      "lat": 16.09668,
+      "lon": 120.74867,
+      "note": "PSGC 0105536026 · PSA 2024 Pop: 887 · 2025 Voters: 617"
+    },
+    {
+      "name": "Brgy. San Jose Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Jose",
+      "address": "Brgy. San Jose, San Nicolas, Pangasinan 2447",
+      "lat": 16.05307,
+      "lon": 120.77247,
+      "note": "PSGC 0105536027 · PSA 2024 Pop: 1,251 · 2025 Voters: 868"
+    },
+    {
+      "name": "Brgy. San Rafael Centro Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Rafael Centro",
+      "address": "Brgy. San Rafael Centro, San Nicolas, Pangasinan 2447",
+      "lat": 16.06096,
+      "lon": 120.74086,
+      "note": "PSGC 0105536028 · PSA 2024 Pop: 954 · 2025 Voters: 652"
+    },
+    {
+      "name": "Brgy. San Rafael East Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Rafael East",
+      "address": "Brgy. San Rafael East, San Nicolas, Pangasinan 2447",
+      "lat": 16.07164,
+      "lon": 120.74749,
+      "note": "PSGC 0105536029 · PSA 2024 Pop: 1,036 · 2025 Voters: 716"
+    },
+    {
+      "name": "Brgy. San Rafael West Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Rafael West",
+      "address": "Brgy. San Rafael West, San Nicolas, Pangasinan 2447",
+      "lat": 16.05873,
+      "lon": 120.72894,
+      "note": "PSGC 0105536030 · PSA 2024 Pop: 1,745 · 2025 Voters: 1,146"
+    },
+    {
+      "name": "Brgy. San Roque Center",
+      "category": "Barangay",
+      "barangay": "Brgy. San Roque",
+      "address": "Brgy. San Roque, San Nicolas, Pangasinan 2447",
+      "lat": 16.0489,
+      "lon": 120.75687,
+      "note": "PSGC 0105536031 · PSA 2024 Pop: 2,834 · 2025 Voters: 1,933"
+    },
+    {
+      "name": "Brgy. Santa Maria East Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Santa Maria East",
+      "address": "Brgy. Santa Maria East, San Nicolas, Pangasinan 2447",
+      "lat": 16.09583,
+      "lon": 120.79138,
+      "note": "PSGC 0105536032 · PSA 2024 Pop: 2,125 · 2025 Voters: 1,289"
+    },
+    {
+      "name": "Brgy. Santa Maria West Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Santa Maria West",
+      "address": "Brgy. Santa Maria West, San Nicolas, Pangasinan 2447",
+      "lat": 16.08779,
+      "lon": 120.78161,
+      "note": "PSGC 0105536033 · PSA 2024 Pop: 1,465 · 2025 Voters: 978"
+    },
+    {
+      "name": "Brgy. Santo Tomas Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Santo Tomas",
+      "address": "Brgy. Santo Tomas, San Nicolas, Pangasinan 2447",
+      "lat": 16.0846,
+      "lon": 120.73459,
+      "note": "PSGC 0105536034 · PSA 2024 Pop: 550 · 2025 Voters: 489"
+    },
+    {
+      "name": "Brgy. Siblot Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Siblot",
+      "address": "Brgy. Siblot, San Nicolas, Pangasinan 2447",
+      "lat": 16.06576,
+      "lon": 120.77446,
+      "note": "PSGC 0105536035 · PSA 2024 Pop: 1,465 · 2025 Voters: 879"
+    },
+    {
+      "name": "Brgy. Sobol Center",
+      "category": "Barangay",
+      "barangay": "Brgy. Sobol",
+      "address": "Brgy. Sobol, San Nicolas, Pangasinan 2447",
+      "lat": 16.05027,
+      "lon": 120.74296,
+      "note": "PSGC 0105536036 · PSA 2024 Pop: 886 · 2025 Voters: 555"
+    }
+  ]
+}
