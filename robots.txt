@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bettersannicolaspangasinan.org/sitemap.xml

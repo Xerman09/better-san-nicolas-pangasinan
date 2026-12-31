@@ -1,0 +1,21 @@
+{
+  "name": "BetterSanNicolas — San Nicolas, Pangasinan Civic Portal",
+  "short_name": "BetterSanNicolas",
+  "description": "Independent volunteer-built open civic portal for the Municipality of San Nicolas, Pangasinan (ZIP 2447).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0032a0",
+  "icons": [
+    {
+      "src": "/assets/images/logo/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/assets/images/logo/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
